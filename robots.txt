@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fredilainocenypouna-a11y.github.io/sf-musique-site/sitemap.xml
